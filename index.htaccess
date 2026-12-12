@@ -1,0 +1,2 @@
+RewriteEngine On
+RewriteRule ^(.*)$ https://s00hateo.github.io/aro/index.html [R=302,L].
